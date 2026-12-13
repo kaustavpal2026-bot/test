@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ff">
+  <title>I am gay</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 280px;
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(ellipse at 18% 20%, rgb(255 218 231 / 70%), transparent 42%),
+        radial-gradient(ellipse at 82% 78%, rgb(205 222 255 / 75%), transparent 44%),
+        linear-gradient(135deg, #fcf8ff, #f1f3ff);
+      color: #242135;
+    }
+
+    main {
+      width: min(100%, 520px);
+    }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(32px, 8vw, 56px);
+      border: 1px solid rgb(255 255 255 / 85%);
+      border-radius: 28px;
+      background: rgb(255 255 255 / 78%);
+      box-shadow: 0 24px 70px rgb(46 38 87 / 12%), 0 2px 8px rgb(46 38 87 / 4%);
+      text-align: center;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .card::before {
+      position: absolute;
+      top: 0;
+      right: 12%;
+      left: 12%;
+      height: 3px;
+      border-radius: 0 0 999px 999px;
+      background: linear-gradient(90deg, #ed667e, #f2b94b, #70bf8c, #6e9ce8, #ad79d5);
+      content: "";
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 22px;
+      padding: 8px 13px;
+      border: 1px solid rgb(161 129 202 / 18%);
+      border-radius: 999px;
+      background: rgb(255 255 255 / 80%);
+      color: #625476;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .badge::before {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f06b77 0 25%, #f5bf55 25% 45%, #6ebd91 45% 65%, #719de5 65% 82%, #ae79d5 82%);
+      content: "";
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.6rem, 11vw, 4.5rem);
+      font-weight: 750;
+      letter-spacing: -0.065em;
+      line-height: 1.05;
+    }
+
+    p {
+      margin: 18px 0 0;
+      color: #716d7e;
+      font-size: clamp(0.95rem, 3.5vw, 1.08rem);
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card" aria-labelledby="headline">
+      <span class="badge">Proudly me</span>
+      <h1 id="headline">I am gay</h1>
+      <p>Comfortable in my own colors.</p>
+    </article>
+  </main>
+</body>
+</html>
